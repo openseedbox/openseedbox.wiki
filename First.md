@@ -1,3 +1,6 @@
-- [./Second](./Second.md)
-- [Second](Second.md)
-- [[MediaWiki style?!!? Second |Second.md]] 
+- [./Second.md](./Second.md)
+- [./Second](./Second)
+- [Second.md](Second.md)
+- [Second](Second)
+- [[MediaWiki style?!!? Second.md |Second.md]]
+- [[MediaWiki style?!!? Second |Second]]
