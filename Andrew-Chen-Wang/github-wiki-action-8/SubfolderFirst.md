@@ -1,0 +1,3 @@
+- [./Second](./SubfolderSecond.md)
+- [Second](SubfolderSecond.md)
+- [[MediaWiki style?!!? Second |SubfolderSecond.md]] 
